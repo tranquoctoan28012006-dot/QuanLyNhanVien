@@ -3,9 +3,10 @@
 # Phần 1: Thông tin sinh viên - đề tài đồ án
 
 ## Sinh viên thực hiện:
-1. [Họ và tên sinh viên 1] - [Mã sinh viên]
-2. [Họ và tên sinh viên 2] - [Mã sinh viên] (Xóa nếu làm cá nhân)
-
+1. Trần Quốc Toản - 24810310450
+2. Nguyễn Hữu Sơn - 24810310436
+3. Phạm Anh Tiến - 24810310635
+   
 ## Đề tài: Xây dựng phần mềm Quản lý nhân viên (C# .NET WinForms)
 
 ## Giới thiệu tổng quan:
@@ -29,7 +30,8 @@
 
 ## Màn hình Thống kê tổng quan (Màn hình mặc định khi khởi chạy)
 <br>Ngay khi khởi chạy chương trình, giao diện **Thống kê tổng quan** sẽ hiển thị mặc định cùng thanh sidebar **QUẢN LÝ NHÂN SỰ** bên trái chứa toàn bộ các nút điều hướng chức năng. Tại đây hiển thị các số liệu tổng hợp và biểu đồ trực quan về tình hình nhân sự, phòng ban và quỹ lương của công ty.
-<br><!-- Dán ảnh GD_ThongKe vào đây -->
+<br><!<img width="1262" height="767" alt="image" src="https://github.com/user-attachments/assets/d2853a93-00fd-4751-bdaa-0265f2ff9548" />
+>
 
 ## Màn hình Danh sách nhân viên
 <br>- Tại menu bên trái chọn **Danh sách nhân viên** trong nhóm **NHÂN VIÊN** để xem toàn bộ nhân sự hiện có (dữ liệu mẫu gồm 8 nhân viên từ `NV001` - Nguyễn Văn An đến `NV008` - Hoàng Thanh Mai).
