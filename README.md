@@ -11,9 +11,9 @@
 
 ## Giới thiệu tổng quan:
 1. Phần giao diện: Gồm khung giao diện chính (`MainForm` với thanh điều hướng bên trái) và tổng cộng **9 giao diện chức năng** chia thành 3 nhóm nghiệp vụ:
-   - Nhóm **Nhân viên**: Danh sách nhân viên, Thêm / Sửa nhân viên, Tìm kiếm nâng cao(Do **Trần Quốc Toản** làm).
-   - Nhóm **Tổ chức & Chấm công**: Phòng ban, Chức vụ, Chấm công(Do **Nguyễn Hữu Sơn** làm).
-   - Nhóm **Lương & Báo cáo**: Bảng lương, Thưởng / Phạt, Thống kê tổng quan(Do **Phạm Anh Tiến** làm).
+   - Nhóm **Nhân viên**: Danh sách nhân viên, Thêm / Sửa nhân viên, Tìm kiếm nâng cao (Do **Trần Quốc Toản** làm).
+   - Nhóm **Tổ chức & Chấm công**: Phòng ban, Chức vụ, Chấm công (Do **Nguyễn Hữu Sơn** làm).
+   - Nhóm **Lương & Báo cáo**: Bảng lương, Thưởng / Phạt, Thống kê tổng quan (Do **Phạm Anh Tiến** làm).
 2. Phần cấu trúc thư mục và tệp mã nguồn:
    - `Models.cs`: Định nghĩa 6 lớp đối tượng dữ liệu (`PhongBan`, `ChucVu`, `NhanVien`, `ChamCong`, `ThuongPhat`, `KetQuaLuong`).
    - `DuLieu.cs`: Lưu trữ và khởi tạo sẵn dữ liệu mẫu (4 phòng ban, 4 chức vụ, 8 nhân viên, dữ liệu chấm công tháng hiện tại và thưởng/phạt) cùng các hàm xử lý nghiệp vụ và tính lương.
